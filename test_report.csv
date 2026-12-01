@@ -1,0 +1,5 @@
+Test_Case_ID,Input,Expected_Behavior,Actual_Behavior,Result
+TC01,"13 rows, 1 missing amount, 1 duplicate",Remove duplicate and fill missing amount,"12 rows, 0 missing values, 0 duplicates",Pass
+TC02,Empty dataset,Display empty dataset error,Input dataset is empty,Pass
+TC03,3 rows with all amounts missing,Display all amounts missing error,All expense amounts are missing,Pass
+TC04,"Food, Entertainment and Travel categories",Preserve all categories,Entertainment category preserved,Pass
